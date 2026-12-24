@@ -1,0 +1,196 @@
+/* AEGIS • capacitive controls. All sizes are CSS px, independent of render scale. */
+#touch33{display:none}
+body.touch33{
+ --tl:max(10px,env(safe-area-inset-left));--tr:max(10px,env(safe-area-inset-right));
+ --tt:max(9px,env(safe-area-inset-top));--tb:max(10px,env(safe-area-inset-bottom));
+ --edge:clamp(35px,10vmin,44px);--tg:clamp(4px,1.3vmin,9px);
+ --ts:clamp(44px,13.3vmin,62px);
+ overscroll-behavior:none;-webkit-touch-callout:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent
+}
+.touch33 :is(#game,#touch33,#touch33 button,#ride){touch-action:none}
+.touch33 :is(#menu,#ko) button{touch-action:manipulation}
+body.touch33[data-mode=play]:not(.knocked) #touch33{
+ display:block;position:fixed;inset:var(--tt) var(--tr) var(--tb) var(--tl);
+ z-index:6;pointer-events:none
+}
+#touch33 [data-bank]{
+ position:absolute;bottom:0;right:0;display:grid;grid-template-columns:repeat(3,var(--ts));
+ gap:var(--tg);pointer-events:none
+}
+.touch33.riding #touch33 [data-bank]{display:none}
+#touch33 button{
+ pointer-events:auto;position:relative;width:var(--ts);height:var(--ts);
+ flex-direction:column;gap:3px;padding:0;
+ background:linear-gradient(145deg,#19344bcc,#091320be 68%);
+ color:#f3fbff;border:1px solid #b1dbf978;border-radius:32%;
+ box-shadow:inset 0 1px #fff2,inset 0 -3px 7px #03112942,0 3px 9px #00102a33;
+ text-transform:uppercase;letter-spacing:.045em;font:600 clamp(8px,2.1vmin,10px)/1 Type,sans-serif;
+ font-variant-numeric:tabular-nums;text-shadow:0 1px 3px #010817;
+ transition:transform 90ms
+}
+#touch33 svg{width:44%;height:44%;color:#b4edff;pointer-events:none}
+#touch33 [data-touch="Pause"]{
+ position:absolute;right:0;top:0;width:var(--edge);height:var(--edge);border-radius:50%
+}
+#touch33 [data-touch="Pause"] svg{stroke-width:3.5;width:52%;height:52%}
+#touch33 [data-touch="Pause"] span{display:none}
+#touch33 [data-touch^="@"]{background:linear-gradient(135deg,#244561de,#0c233add);border-color:#9bdffc9e}
+#touch33 :is([data-touch="Fire"],[data-touch="Laser"]){
+ border-radius:50%;border-color:#ffdb91ba;background:linear-gradient(135deg,#5b402bd6,#211921de);
+ box-shadow:0 0 0 2px #1c223756,inset 0 0 0 3px #ffcd7216
+}
+#touch33 :is([data-touch="Fire"],[data-touch="Laser"],[data-touch="ShiftLeft"],[data-bank="skills"] [data-meter$="Skill"]) svg{color:#ffd78a}
+#touch33 [data-bank="skills"] :is([data-touch="Digit5"],[data-touch="Digit6"]) svg{color:#80eeff}
+#touch33 button.charged,#touch33 button.held{
+ background:linear-gradient(145deg,#17617c,#086582df);color:white;border-color:#ccf7ff;
+ box-shadow:0 0 14px #41c5fa77,inset 0 0 0 2px #baf5ff30
+}
+#touch33 button.held{transform:scale(.94)}
+#stick33{
+ position:fixed;width:clamp(82px,24vmin,124px);aspect-ratio:1;transform:translate(-50%,-50%);
+ background:radial-gradient(circle,#9be8ff42 0 7%,#0b213280 9% 62%,#7cdaff38 64% 66%,#12243c70 68%);
+ border:1px solid #cff2ffbe;border-radius:50%;display:grid;place-items:center
+}
+#stick33:before{
+ content:"";position:absolute;top:-11%;width:13%;height:13%;border:solid var(--cyan);
+ border-width:3px 3px 0 0;transform:rotate(-45deg)
+}
+#stick33 i{
+ display:block;width:42%;aspect-ratio:1;border-radius:50%;border:2px solid #e6fbffde;
+ background:radial-gradient(circle,#86ddffd0,#368ebaad);box-shadow:0 0 18px #76dafa64;will-change:transform
+}
+#stick33.boost{border-color:var(--gold);box-shadow:0 0 14px #ffb44777}
+#stick33.boost i{background:var(--gold);border-color:#fff1bb}
+#stick33.boost:before{border-color:var(--gold)}
+
+/* Leave the stock equipment ribbon in the DOM for live cooldown values. */
+.touch33 #hud :is(.equip,#hints),.touch33 #ride kbd,.touch33 #menu kbd{display:none!important}
+.touch33 #hud .suitinfo{top:var(--tt);left:var(--tl);gap:6px;font-size:16px;letter-spacing:.045em}
+.touch33 #hud .suitinfo svg{width:23px;height:23px}
+.touch33 #hud .suitinfo small{font-size:9px;padding-left:6px}
+.touch33 #race{top:var(--tt);right:calc(var(--tr) + var(--edge) + 10px);font-size:12px;max-width:40vw;text-align:right}
+.touch33 #status{top:calc(var(--tt) + 36px);width:min(78vw,420px);font-size:12px;letter-spacing:.03em}
+.touch33 #bottom{bottom:var(--tb);left:var(--tl);right:auto}
+.touch33 #bottom .meters{width:clamp(107px,28vmin,140px)}
+.touch33 #hud .velocity{gap:4px}
+.touch33 #hud .meters b{font-size:22px}
+.touch33 #hud .meters #alt{font-size:17px}
+.touch33 #hud .meters small{font-size:8px;letter-spacing:.02em}
+.touch33 #hud .divider{height:11px;margin:0 3px}
+.touch33 #hud .vital{margin-bottom:5px;font-size:9px}
+.touch33 #hud .track{height:4px;margin-top:3px}
+.touch33 #ride:not([hidden]){
+ pointer-events:auto;z-index:7;bottom:calc(var(--tb) + 5px);
+ gap:8px;padding:0 12px;border:1px solid #ffbd52aa;font-size:12px;max-width:90vw;
+ white-space:normal;color:var(--gold);min-height:44px
+}
+.touch33 #rideChoice:not([hidden]){min-height:42px}
+.touch33.riding #ride:not([hidden]){bottom:var(--tb)}
+@media(max-width:710px){
+ .touch33:not(.riding) #ride:not([hidden]){bottom:calc(var(--tb) + 3 * var(--ts) + 2 * var(--tg) + 8px)}
+}
+@media(max-height:425px) and (max-width:710px){
+ .touch33:not(.riding) #ride:not([hidden]){bottom:calc(var(--tb) + 4px);left:calc((100vw - 3 * var(--ts) + 116px) * .5);max-width:calc(100vw - 3 * var(--ts) - 164px)}
+}
+@media(max-width:500px){
+ .touch33 #race{font-size:10px;max-width:35vw}
+ .touch33 #hud .suitinfo small{display:none}
+}
+
+/* Home / pause / suit carousel */
+.touch33 #menu .brand,.touch33 #menu .intro .stats,.touch33 #menu #lightMode span,
+.touch33 #menu #weatherMode span,.touch33 #menu #stats span,.touch33 #menu .inspectTools span{display:none}
+.touch33 #menu header,.touch33 #menu .foot{left:var(--tl);right:var(--tr)}
+.touch33 #menu header{top:var(--tt);justify-content:flex-end}
+.touch33 #menu .tools{gap:var(--tg)}
+.touch33 #menu .tools button,.touch33 #menu .tools :is(#weatherMode,#settingsOpen,#pauseSettings),.touch33 #menu .inspectTools button,.touch33 #menu .picker button{
+ padding:0;width:var(--edge);height:var(--edge)
+}
+.touch33 #menu .tools button svg,.touch33 #menu .inspectTools svg{width:19px;height:19px}
+.touch33 #menu .foot{bottom:var(--tb);gap:8px}
+.touch33 #menu #help{padding:0 10px;height:var(--edge);font-size:10px;letter-spacing:.04em}
+.touch33 #menu #help svg{display:none}
+.touch33 #menu .intro .actions{gap:var(--tg);pointer-events:auto}
+.touch33 #menu .actions button{
+ height:var(--tu);grid-template-columns:calc(.66 * var(--tu)) 1fr;grid-template-rows:1fr;
+ gap:5%;padding:0 5%;font-size:clamp(14px,4vmin,22px);transform:none
+}
+.touch33 #menu .actions button :is(span,i){grid-row:1;align-self:center}
+.touch33 #menu .actions button small,.touch33 #menu .actions button>svg{display:none}
+.touch33 #menu .actions i{width:100%}
+.touch33 #menu .actions i svg{display:block}
+.touch33 #menu .intro #hangarSwitch #gallery{
+ height:var(--tu);width:100%;font-size:clamp(14px,4vmin,22px)
+}
+.touch33 #menu .intro #hangarSwitch #gallery .button-label{display:block}
+.touch33 #menu .picker{filter:drop-shadow(0 2px 6px #000);text-shadow:0 1px 4px #001124}
+.touch33 #menu .picker strong{font-size:clamp(20px,4vmin,30px);margin:2px 0}
+.touch33.overview #menu .intro{inset:var(--tt) auto auto var(--tl)}
+.touch33.overview #menu .intro #hangarSwitch{width:clamp(100px,18vw,164px)}
+.touch33.overview #menu .intro #hangarSwitch #gallery{height:var(--edge)}
+.touch33.overview #menu .foot{bottom:var(--tb)}
+.touch33.overview #menu #equipArmor{font-size:16px;min-width:106px}
+.touch33.overview #menu .picker{bottom:var(--tb);gap:4px;left:50%}
+
+@media(min-aspect-ratio:11/10){
+ .touch33 #menu{
+  --nav:clamp(145px,26vw,310px);
+  --tu:clamp(30px,(100dvh - var(--tt) - var(--tb) - 5 * var(--tg) - 12vmin)/6,72px)
+ }
+ .touch33:not(.overview) #menu .intro{
+  inset:calc((100% + var(--tt) - var(--tb)) * .5) auto auto var(--tl);
+  transform:translateY(-50%);width:var(--nav)
+ }
+ .touch33:not(.overview) #menu h1{width:min(39vmin,100%);margin:0 0 2vmin}
+ .touch33:not(.overview) #menu h2.paused{font-size:10vmin;margin-bottom:3vmin}
+ .touch33:not(.overview) #menu .intro #hangarSwitch{margin-top:var(--tg)}
+ .touch33:not(.overview) #menu .foot{left:calc(var(--tl) + var(--nav) + 12px);justify-content:flex-end}
+ .touch33:not(.overview) #menu .picker{left:62%;bottom:calc(var(--tb) + var(--edge) + 9px)}
+}
+@media(max-aspect-ratio:11/10){
+ .touch33 #menu{
+  --nav:min(92vw,560px);--tu:clamp(41px,7dvh,60px);
+  --rowY:calc(var(--tb) + var(--edge) + 10px)
+ }
+ .touch33:not(.overview) #menu header{justify-content:center}
+ .touch33:not(.overview) #menu .intro{
+  inset:calc(var(--tt) + var(--edge) + 12px) auto var(--rowY) 50%;height:auto;
+  transform:translateX(-50%);width:var(--nav);pointer-events:none
+ }
+ .touch33:not(.overview) #menu .intro h1{width:min(35vw,180px);margin:0}
+ .touch33:not(.overview) #menu .intro .actions{
+  position:absolute;bottom:0;left:0;transform:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))
+ }
+ .touch33:not(.overview) #menu .intro .actions button{
+  font-size:clamp(13px,3.8vw,22px);padding:0 4%;grid-template-columns:min(8vw,calc(.63 * var(--tu))) 1fr
+ }
+ .touch33:not(.overview) #menu .intro #hangarSwitch{
+  position:absolute;inset:auto 0 0 auto;transform:none;width:calc((100% - var(--tg))/2);margin:0
+ }
+ .touch33:not(.overview) #menu .picker{left:50%;bottom:calc(var(--rowY) + 3 * var(--tu) + 2 * var(--tg) + 10px)}
+ .touch33[data-mode=pause] #menu .intro{top:44%;bottom:auto;transform:translate(-50%,-50%)}
+ .touch33[data-mode=pause] #menu .intro h2{font-size:11vmin;text-align:center;margin:0 0 22px}
+ .touch33[data-mode=pause] #menu .intro .actions{position:static}
+}
+@media(max-width:625px){
+ .touch33.overview #menu .picker{bottom:calc(var(--tb) + var(--edge) + 10px)}
+ .touch33.overview #menu .intro #hangarSwitch{width:var(--edge)}
+ .touch33.overview #menu .intro #hangarSwitch #gallery .button-label{display:none}
+ .touch33.overview #menu .intro #gallery .button-surface{padding:0}
+}
+@media(max-width:350px){
+ .touch33 #menu{--edge:34px;--tg:3px}
+}
+#touchHelp33{
+ width:min(92vw,490px);max-height:calc(100dvh - var(--tt) - var(--tb) - 16px);
+ padding:clamp(16px,5vmin,32px);border:1px solid var(--line);border-radius:18px;
+ background:var(--panel);color:#eaf6ff;overscroll-behavior:contain
+}
+#touchHelp33::backdrop{background:#010916b8}
+#touchHelp33 h2{font-size:28px;letter-spacing:.03em;margin:4px 0 15px}
+#touchHelp33 p{font-size:14px;line-height:1.45;color:#d0e3f2}
+#touchHelp33 b{color:var(--amber)}
+#touchHelp33 button{background:#122c44;border:1px solid var(--line);border-radius:9px;min-height:40px}
+#touchHelp33 button:first-child{float:right;width:40px}
+#touchHelp33 button:last-child{padding:0 15px;gap:8px;font-size:14px;color:var(--ice)}
+

@@ -1,0 +1,23 @@
+#net{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:#050a12cc;font:16px 'Barlow Condensed',sans-serif;color:#eef6ff;overflow:auto}
+#net[hidden]{display:none}
+.netbox{width:min(360px,92vw);padding:20px;background:#0e1826;border:1px solid #2c4360;border-radius:12px;display:flex;flex-direction:column;gap:9px;margin:16px 0}
+.netbox h2,.netbox h3,.netbox p{margin:0}
+.netbox label{display:flex;flex-direction:column;gap:4px}
+.netbox input,.netbox select,.netbox button{font:600 17px 'Barlow Condensed',sans-serif;padding:9px 12px;border-radius:7px;border:1px solid #38557a;background:#132338;color:#eef6ff}
+.netbox button{cursor:pointer}
+.netbox button.main{background:#ffb538;border-color:#ffb538;color:#10151d}
+.netbox ul{margin:0;padding-left:18px}
+.netcode{font:800 30px Oxanium,sans-serif;letter-spacing:.1em;color:#ffc559}
+.neterr{color:#ffb18f;overflow-wrap:anywhere}
+#nethud{position:fixed;inset:0;pointer-events:none;z-index:5;font:15px 'Barlow Condensed',sans-serif;color:#eef6ff;text-shadow:0 1px 3px #000}
+body:not(.netplay) #nethud{display:none}
+.netboard{position:absolute;top:12px;right:14px;text-align:right}
+.netboard b,.netboard small{display:block}
+.netgoal{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-weight:600;font-size:18px;text-align:center;max-width:55vw}
+.netcount{position:absolute;top:34%;width:100%;text-align:center;font:800 36px Oxanium,sans-serif}
+.nettag{position:absolute;left:0;top:0;text-align:center;white-space:nowrap}
+.nettag[hidden]{display:none}
+.nettag span{display:block}
+.nettag i{display:block;height:4px;margin:auto;background:currentColor}
+body.netplay #restart,body.netplay #patrol,body.netplay #invasion,body.netplay #course,body.netplay #ko{display:none!important}
+.edition{display:block;font:700 clamp(14px,2.2vw,22px) Oxanium,sans-serif;letter-spacing:.34em;color:#ffc559;margin-top:6px}

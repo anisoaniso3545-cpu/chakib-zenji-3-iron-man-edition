@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEGIS / Motion Lab</title>
+<style>
+/*STYLE*/</style></head>
+<body><canvas id="view"></canvas>
+<header><div><!--WORDMARK--><small>Motion lab</small></div><div class="credits">Credits &nbsp; <a target="_blank" rel="noopener noreferrer" href="https://github.com/Mnilax/aegis">AEGIS</a> &nbsp;by&nbsp; <a target="_blank" rel="noopener noreferrer" href="https://x.com/mnilax">Mnilax</a></div><a href="AEGIS.html">Launch game ↗</a></header>
+<main><aside>
+<small id="index">SUIT</small><h1 id="label">Titan</h1>
+<div class="row"><button id="prev" aria-label="Previous suit">‹</button><select id="suit" aria-label="Armor"></select><button id="next" aria-label="Next suit">›</button></div>
+<button id="compare" aria-keyshortcuts="C">Swap with <span id="otherSuit"></span><kbd>C</kbd></button>
+<section><small>Movement</small><select id="motion" aria-label="Animation"></select><button style="margin-top:10px" id="vfx">Effects on</button></section>
+<p>Drag to orbit. Scroll to zoom.<br>Press <b>C</b> to freeze the frame and swap between the last two suits.</p>
+<p><b>Space</b> &nbsp; Play or pause<br><b>← →</b> &nbsp; Step one frame</p>
+</aside>
+<div id="pose"><button>Front</button><button>Profile</button><button>Rear</button><button>Angle</button></div>
+</main>
+<footer><button id="run">Pause</button><button id="back" aria-label="One frame back">−1</button><button id="forward" aria-label="One frame ahead">+1</button><input id="track" type="range" min="0" max="119" value="0" aria-label="Frame"><span id="time">000 / 120</span><select id="rate" aria-label="Speed"><option value="1">1 ×</option><option value=".5" selected>0.5 ×</option><option value=".25">0.25 ×</option><option value=".1">0.1 ×</option></select></footer>
+<div id="fail" role="alert"></div><script type="text/plain" id="sky">SKY_TEXTURE</script><script>//!LAB
+</script></body></html>

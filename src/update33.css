@@ -1,0 +1,9 @@
+body:not([data-mode=home]) #invasion,body:not([data-mode=pause]) #meridian{display:none!important}
+#menu .actions #invasion i{color:#e5aeff;background:linear-gradient(130deg,#553969,#262037)}
+#menu .actions #invasion:is(:hover,:focus-visible){border-color:#e3a9ff}
+#menu .actions #meridian i{color:#8ce5ff}
+#menu .intro .actions{--unit:clamp(38px,7.15vh,90px);gap:clamp(5px,.9vh,12px)}
+@media(max-height:530px){#menu .intro .actions{--unit:8.4vh}}
+@media(max-aspect-ratio:4/5){#menu .intro .actions{--unit:5.35vh;gap:.55vh}}
+body.encounter33 .vital{display:block}
+body.encounter33 #hints{display:none}

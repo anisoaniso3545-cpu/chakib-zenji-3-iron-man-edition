@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chakib Zenji 3 · Iron Man edition</title><style>/*STYLE*/</style></head>
+<body data-mode="boot">
+<canvas id="game"></canvas>
+<output id="meter19" hidden aria-live="off"></output>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+ <symbol id="i-wing" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 2 4.5 5.2L12 12 7.5 7.2ZM0 5l5 1 7 8 7-8 5-1-2 4-2 .4-8 10-8-10L2 9Z"/></symbol>
+ <symbol id="i-chev" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8" stroke-width="2.2"/></symbol>
+ <symbol id="i-flight" viewBox="0 0 24 24"><path d="M12 2.5 22 20l-10-4.5L2 20 12 2.5Zm0 7v6"/></symbol>
+ <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2 3.8 5.5V12c0 3.4 3.1 6.7 8.2 10 5.1-3.3 8.2-6.6 8.2-10V5.5ZM8 10l4-2.5 4 2.5m-8 4 4-2.5 4 2.5"/></symbol>
+ <symbol id="i-gate" viewBox="0 0 24 24"><path d="M6 4a9.5 9.5 0 1 1-3 10m0-4h5l4-4 3 11 2.3-5H22"/></symbol>
+ <symbol id="i-restore" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 6M4 4v6h6"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5V21h-6v-8H9v8H3Z"/></symbol>
+ <symbol id="i-all" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+ <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6M7 10.5h7m-3.5-3.5v7"/></symbol>
+ <symbol id="i-fullscreen" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+ <symbol id="i-pulse" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.6"/><path d="M6.5 4A10 10 0 0 0 4 17.5m13.5-14A10 10 0 0 1 20 18M12 2V.5M12 23v-2m-5.5-1.6A10 10 0 0 0 17 20"/><circle fill="currentColor" cx="12" cy="12" r="1.5"/></symbol>
+ <symbol id="i-lasers" viewBox="0 0 24 24"><path d="m3 17 6.5-6.5m-2.5 10 6.5-6.5M15 5l-3 2 4 4 2-3m0-3 3-3m-8 1V1m8 10h2M4 8l2 1m10 9 1 2"/></symbol>
+ <symbol id="i-shock" viewBox="0 0 24 24"><ellipse cx="12" cy="14" rx="10" ry="5"/><path d="M6 14a6 6 0 1 1 12 0M12 5V2m7 6 2-2M5 8 3 6"/><ellipse cx="12" cy="14" rx="2.9" ry="1.4"/></symbol>
+ <symbol id="i-fracture" viewBox="0 0 24 24"><path d="M2 12 12 2l10 10-10 10ZM1 12h7l3-4 2 8 3-4h7"/></symbol>
+ <symbol id="i-core" viewBox="0 0 24 24"><path d="M3 9V5l4-2m10 0 4 2v4m0 6v4l-4 2M7 21l-4-2v-4M12 4l8 8-8 8-8-8z"/><path d="M12 9l3 3-3 3-3-3z" fill="currentColor"/></symbol>
+ <symbol id="i-swarm" viewBox="0 0 24 24"><path d="M12 3 9 8h6zm-7 6-3 5h6zm14 0-3 5h6zM5 17v3m14-3v3m-7-9v11"/></symbol>
+ <symbol id="i-field" viewBox="0 0 24 24"><path d="M12 2 3.5 5.5V11c0 5 4 9 8.5 11 4.5-2 8.5-6 8.5-11V5.5Z"/><path d="m8 10 4-2.5 4 2.5v4l-4 2.5L8 14zM12 3v4m-7 9 3-2m11 2-3-2"/></symbol>
+ <symbol id="i-tether" viewBox="0 0 24 24"><path d="M2 19 13 8m-8 14L16 11M9 5l5-3 8 8-3 5M10 10l4 4"/><circle cx="17.5" cy="6.5" r="2"/></symbol>
+ <symbol id="i-sweep" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6"/><path d="M2 19 9 14m6-4 7-5M4 13a8 8 0 0 1 11-8m5 6a8 8 0 0 1-11 8M12 2l3 3-4 1m1 16-3-3 4-1"/></symbol>
+ <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 2c1 6-8 7-4.5 13 0-3 3-3.5 3.8-6 3.5 4 5.6 4 4-2.3C19.5 10 20 13 20 15a8 7 0 1 1-16 0c0-6 6-6 9-13Z"/><path d="M12 21c-3-2-1-4 1-6 .1 2 3 3.5 0 6"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-stats" viewBox="0 0 24 24"><path d="M3 21h18M5 17v-6m7 6V3m7 14V7" stroke-width="2.4"/></symbol>
+ <symbol id="i-run" viewBox="0 0 24 24"><circle cx="16" cy="4" r="2"/><path d="m5 10 3-3 5 .8 3 4H21M13 8l-3.5 6L16 17v5M9 15l-2 4H2"/></symbol>
+</defs></svg>
+<div id="vignette"></div><div id="flash"></div>
+<main id="menu">
+ <header>
+  <div class="brand"><svg aria-hidden="true"><use href="#i-wing"/></svg><span>CHAKIB ZENJI 3</span></div>
+  <div class="tools">
+   <button id="settingsOpen" title="Settings [,]" aria-label="Settings" aria-haspopup="dialog" aria-controls="settings32"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4l.6 2.8 1.8 1 2.7-.85 2 3.5-2.1 2v3.1l2.1 2-2 3.5-2.7-.85-1.8 1L14 22h-4l-.6-2.8-1.8-1-2.7.85-2-3.5 2.1-2v-3.1l-2.1-2 2-3.5 2.7.85 1.8-1Z"/><circle cx="12" cy="12" r="3.3"/></svg></button>
+   <button id="pauseSettings" class="paused" title="Settings [,]" aria-label="Settings" aria-haspopup="dialog" aria-controls="settings32"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4l.6 2.8 1.8 1 2.7-.85 2 3.5-2.1 2v3.1l2.1 2-2 3.5-2.7-.85-1.8 1L14 22h-4l-.6-2.8-1.8-1-2.7.85-2-3.5 2.1-2v-3.1l-2.1-2 2-3.5 2.7.85 1.8-1Z"/><circle cx="12" cy="12" r="3.3"/></svg></button>
+   <button id="stats" title="Statistics" aria-label="Statistics" aria-haspopup="dialog" aria-controls="statistics"><svg aria-hidden="true"><use href="#i-stats"/></svg><span>Statistics</span></button>
+   <button id="lightMode" title="City light [N] · Auto selects sunset at the launch deck" aria-label="City light · Auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20M6 20h12M6 14a6 6 0 0 1 12 0M12 2v3M4 5l2 2M1 12l2 .4M20 5l-2 2m5 5-2 .4"/></svg><span>Auto</span></button>
+   <button type="button" id="weatherMode" title="Weather [O] · Auto" aria-label="Weather · Auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16h11a4 4 0 0 0 .1-8 6.1 6.1 0 0 0-11.45 1A3.55 3.55 0 0 0 7 16Z"/><path d="m8 19-1 2m6-2-1 2m6-2-1 2"/></svg><span>Weather</span></button>
+   <button id="sound" title="Mute sound [M]" aria-label="Game sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor" stroke="none"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+   <section class="sl-component" data-kind="buttons-expand-toggle" data-active="false" aria-label="Fullscreen">
+    <button id="full" title="Fullscreen" class="motion-button" type="button" data-action aria-label="Enter fullscreen" aria-pressed="false">
+      <span class="button-surface" aria-hidden="true"><span class="button-icon"><svg viewBox="0 0 24 24" focusable="false"><path class="expand-corner corner-tl" d="M10 5H5v5"/><path class="expand-corner corner-tr" d="M14 5h5v5"/><path class="expand-corner corner-br" d="M19 14v5h-5"/><path class="expand-corner corner-bl" d="M10 19H5v-5"/></svg></span><span class="button-label" data-label>Enter fullscreen</span></span>
+    </button>
+    <p class="component-status" hidden data-status role="status" aria-live="polite" aria-atomic="true">Display is compact.</p>
+  </section>
+  </div>
+ </header>
+ <section class="intro">
+  <h1 aria-label="Chakib Zenji 3, Iron Man edition"><!--WORDMARK--><span class="edition">IRON MAN EDITION</span></h1>
+  <dl class="stats">
+   <div><dt>Top speed</dt><dd><b id="boostStat"></b> km/h</dd></div>
+   <div><dt>Impact</dt><dd><b id="forceStat"></b> ×</dd></div>
+   <div><dt>Full boost</dt><dd><b id="timeStat"></b> s</dd></div>
+   <div id="driveInfo" hidden><dt></dt><dd></dd></div>
+  </dl>
+  <h2 class="paused">Paused</h2>
+  <div class="actions">
+   <button id="online"><span>Multiplayer</span><small>Play with friends</small><i><svg aria-hidden="true"><use href="#i-all"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="start" disabled><span>Starting systems</span><small>Explore the city</small><i><svg aria-hidden="true"><use href="#i-flight"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="patrol"><span>City patrol</span><small>Fight street gangs</small><i><svg aria-hidden="true"><use href="#i-badge"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="invasion"><span>Invasion</span><small>Close the rift</small><i><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 20a9.5 9.5 0 1 1 10 0M5 12a7 7 0 1 1 14 0M12 9v13m-4-7 4-6 4 6"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="course"><span>Gate run</span><small>Race the clock</small><i><svg aria-hidden="true"><use href="#i-gate"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="pier"><span>Northstar Pier</span><small>Explore the rides</small><i><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="10" r="8"/><circle cx="12" cy="10" r="2"/><path d="M12 2v6m-7 6 5-3m4-2 5-3M5 6l5 3m4 2 5 3M6 22l6-10 6 10M5 22h14"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="meridian" class="paused"><span>Meridian</span><small>Visit the skyport</small><i><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="m7 7 10 10M7 17 17 7M12 4l3 8-3 8-3-8z"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="restart" class="paused"><span>Restore city</span><small>Rebuild and restart</small><i><svg aria-hidden="true"><use href="#i-restore"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+   <button id="hangar" class="paused"><span>Main menu</span><small>Change your armor</small><i><svg aria-hidden="true"><use href="#i-home"/></svg></i><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+  </div>
+   <section id="hangarSwitch" class="sl-component" data-kind="buttons-view-switch" data-active="false" aria-label="Hangar view">
+    <button id="gallery" title="Hangar [G]" class="motion-button" type="button" data-action aria-label="Hangar" aria-pressed="false">
+      <span class="button-surface" aria-hidden="true"><span class="button-icon"><svg viewBox="0 0 24 24" focusable="false"><g class="view-grid"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></g><g class="view-list"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="5" cy="6" r="1"/><circle cx="5" cy="12" r="1"/><circle cx="5" cy="18" r="1"/></g></svg></span><span class="button-label" data-label>Hangar</span><kbd>G</kbd></span>
+    </button>
+    <p class="component-status" hidden data-status role="status" aria-live="polite" aria-atomic="true">Grid view is active.</p>
+  </section>
+ </section>
+ <div id="inspect" aria-label="Drag to rotate. Double-click to inspect."></div>
+ <section class="picker" aria-label="Equipped armor">
+  <button id="prev" title="Previous armor" aria-label="Previous armor"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+  <div aria-live="polite">
+   <div id="suitLabel">01 / 25</div>
+   <strong id="suitName">Titan</strong>
+   <div id="spec">Balanced</div>
+  </div>
+  <button id="next" title="Next armor" aria-label="Next armor"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+ </section>
+ <div class="foot">
+  <button id="help" aria-haspopup="dialog" aria-controls="guide" title="Open flight manual [H]"><kbd>H</kbd> Controls &amp; tricks <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19h7c6 0 9-10 4-10s-4 10 5 10h2M3 6h11l-2.8-3M14 6l-3 3"/></svg></button>
+  <div class="inspectTools"><button id="assemble" title="Replay suit assembly [Y]" aria-label="Suit up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 12 2l7 3v9l-3 6-4 2-4-2-3-6zM5 10l5 2m4 0 5-2M9 20l1-4h4l1 4"/></svg><span>Suit up</span></button>
+  <button id="zoom" aria-label="Inspect suit"><svg aria-hidden="true"><use href="#i-zoom"/></svg><span>Inspect suit</span></button></div>
+  <button id="equipArmor" type="button">Equip suit <kbd>Enter</kbd></button>
+ </div>
+</main>
+<div id="ride" hidden><span id="rideChoice" hidden><kbd>Y</kbd> Next ride</span><kbd>Enter</kbd><span></span></div>
+<div id="hud">
+ <div class="suitinfo"><svg aria-hidden="true"><use href="#i-wing"/></svg><span id="suitHud"></span><small id="stance"></small></div>
+ <div id="race"></div><div id="marker"></div>
+ <div id="reticle"><i></i></div>
+ <div id="bottom">
+  <div class="meters">
+   <div class="vital"><div>Armor <span id="hpText">100</span></div><div class="track"><div id="health"></div></div></div>
+   <div class="velocity"><b id="km">0</b> <small>KM/H</small><span class="divider"></span><b id="alt">5</b> <small>M</small></div>
+   <div class="track"><div id="charge"></div></div>
+  </div>
+  <div class="equip">
+   <div id="pulse" aria-label="Palm pulse"><svg aria-hidden="true"><use href="#i-pulse"/></svg><span>LMB</span></div>
+   <div id="laser" aria-label="Twin beams"><svg aria-hidden="true"><use href="#i-lasers"/></svg><span>RMB</span></div>
+   <div id="coreSkill" aria-label="Chest beam"><svg aria-hidden="true"><use href="#i-core"/></svg><span>1</span></div>
+   <div id="swarmSkill" aria-label="Shoulder salvo"><svg aria-hidden="true"><use href="#i-swarm"/></svg><span>2</span></div>
+   <div id="burnSkill" aria-label="Fire jets"><svg aria-hidden="true"><use href="#i-fire"/></svg><span>3</span></div>
+   <div id="sweepSkill" aria-label="Solar sweep"><svg aria-hidden="true"><use href="#i-sweep"/></svg><span>4</span></div>
+   <div id="fieldSkill" aria-label="Aegis field"><svg aria-hidden="true"><use href="#i-field"/></svg><span>5</span></div>
+   <div id="tetherSkill" aria-label="Flux tether"><svg aria-hidden="true"><use href="#i-tether"/></svg><span>6</span></div>
+   <div id="burst" aria-label="Shock wave"><svg aria-hidden="true"><use href="#i-shock"/></svg><span>Q</span></div>
+   <div id="rift" aria-label="Fracture"><svg aria-hidden="true"><use href="#i-fracture"/></svg><span>X</span></div>
+  </div>
+ </div>
+ <aside id="coach" hidden role="status"></aside>
+ <div id="hints">
+   <div><span>Space</span> Lift <span>Shift</span> Boost <span>U</span> Loop <span>V</span> Flip <span>H</span> Controls &amp; tricks</div>
+   <div><span>J</span> Strike <span>K</span> Guard <span>L</span> Dodge <span>Tab</span> Focus <span>H</span> Controls &amp; tricks</div>
+  </div>
+ <div id="status" role="status"></div>
+</div>
+<section id="ko" role="dialog" aria-modal="true" aria-labelledby="koTitle">
+ <div><h2 id="koTitle">Armor offline</h2><p>Press <kbd>R</kbd> to restart the encounter.</p>
+ <div class="actions"><button id="retry"><span>Retry patrol</span><svg aria-hidden="true"><use href="#i-restore"/></svg><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div>
+ </div>
+</section>
+<dialog id="guide" hidden aria-labelledby="helpTitle">
+ <div class="sheet">
+  <div class="manualBar">
+   <h2 id="helpTitle">Flight manual</h2>
+   <div role="tablist" aria-label="Manual sections" class="gn-toolbar gn-tabbar" id="manualTabs">
+   <button type="button" class="gn-button" role="tab" id="manualTab0" aria-controls="manualPage">Tricks</button>
+   <button type="button" class="gn-button" role="tab" id="manualTab1" aria-controls="manualPage">Flight</button>
+   <button type="button" class="gn-button" role="tab" id="manualTab2" aria-controls="manualPage">Combat</button>
+   <button type="button" class="gn-button" role="tab" id="manualTab3" aria-controls="manualPage">System</button>
+   </div>
+   <button id="dismiss" aria-label="Close controls"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div role="tabpanel" id="manualPage">
+   <div id="stuntDeck">
+    <div id="trickList" role="tablist" aria-label="Flight tricks" aria-orientation="vertical"></div>
+    <div id="trickDetail" role="tabpanel">
+     <div id="plot" aria-hidden="true"></div>
+     <div class="moveCopy">
+      <small id="where"></small>
+      <h3 id="moveTitle"></h3>
+      <p id="method"></p>
+      <p id="tip"></p>
+     </div>
+     <div class="lessonButtons">
+      <section class="sl-component" data-kind="buttons-pin-toggle" data-active="false" aria-label="Flight tip">
+    <button id="pinMove" class="motion-button" type="button" data-action aria-label="Pin to HUD" aria-pressed="false">
+      <span class="button-surface" aria-hidden="true"><span class="button-icon"><svg viewBox="0 0 24 24" focusable="false"><g class="pin-glyph"><path class="pin-head" d="M8.5 3.5h7l-.9 4.4 3.2 3.2v1.7H6.2v-1.7l3.2-3.2Z"/><path class="pin-needle" d="M12 12.8V21"/></g></svg></span><span class="button-label" data-label>Pin to HUD</span></span>
+    </button>
+    <p class="component-status" hidden data-status role="status" aria-live="polite" aria-atomic="true">Item is not pinned.</p>
+  </section>
+      <button id="practice">Practice <svg aria-hidden="true"><use href="#i-flight"/></svg></button>
+     </div>
+    </div>
+   </div>
+   <div id="reference" tabindex="0" hidden></div>
+  </div>
+ </div>
+</dialog>
+<dialog id="settings32" aria-labelledby="s-title"></dialog>
+<dialog id="statistics" aria-labelledby="statsTitle">
+ <div class="logTop">
+  <h2 id="statsTitle">Statistics</h2>
+  <div class="logScope" role="group" aria-label="Statistics period">
+   <button id="statsSession" aria-pressed="true">This session</button>
+   <button id="statsTotal" aria-pressed="false">All time</button>
+  </div>
+  <button id="statsClose" aria-label="Close statistics" autofocus><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+ </div>
+ <div class="logDistances">
+  <div><h3><svg aria-hidden="true"><use href="#i-flight"/></svg>Flight distance</h3><strong data-metric="flight">0.000</strong> km</div>
+  <div><h3><svg aria-hidden="true"><use href="#i-run"/></svg>Running distance</h3><strong data-metric="run">0.000</strong> km</div>
+ </div>
+ <div id="distanceSplit" class="empty" aria-hidden="true"></div>
+ <div class="logDetails">
+  <section><h3>Pilot</h3>
+   <dl>
+    <div><dt>Top flight speed</dt><dd><b data-metric="speed">0</b> km/h</dd></div>
+    <div><dt>Peak altitude</dt><dd><b data-metric="altitude">0</b> m</dd></div>
+    <div><dt>Longest flight</dt><dd><b data-metric="longest">0.000</b> km</dd></div>
+    <div><dt>Time played</dt><dd><b data-metric="time">00:00:00</b></dd></div>
+   </dl>
+  </section>
+  <section><h3>City damage</h3>
+   <dl>
+    <div><dt>Damaged area</dt><dd><b data-metric="area">0</b> m²</dd></div>
+    <div><dt>Structural collapses</dt><dd><b data-metric="collapses">0</b></dd></div>
+    <div><dt>Cars damaged</dt><dd><b data-metric="cars">0</b></dd></div>
+    <div><dt>Streetlights down</dt><dd><b data-metric="lights">0</b></dd></div>
+   </dl>
+  </section>
+  <section class="logPatrol"><h3>Patrol</h3>
+   <dl>
+    <div><dt>Enemies defeated</dt><dd><b data-metric="defeats">0</b></dd></div>
+    <div><dt>Incidents resolved</dt><dd><b data-metric="incidents">0</b></dd></div>
+   </dl>
+  </section>
+ </div>
+ <div id="milestones"></div>
+ <div class="logNote"><span>Area includes damaged bridge decks and estimated floor space lost.</span><span id="statsStorage"></span></div>
+</dialog>
+<div id="error" hidden></div>
+<script id="sky" type="text/plain">SKY_TEXTURE</script>
+<script id="street" type="application/json">ASPHALT_TEXTURES</script>
+<script>
+{
+  const box=document.getElementById('error')
+  // Injected wallet scripts can collide on a page that never uses a provider.
+  // Leave browser diagnostics intact and keep the game banner for other failures.
+  function showError(message,error){
+    if(/^(?:Uncaught (?:\(in promise\) )?)?(?:TypeError: )?Cannot redefine property: ethereum$/.test(message)
+      && (!error?.name || error.name==='TypeError')) return
+    box.textContent=message
+    box.hidden=false
+  }
+  window.addEventListener('error',e=>showError(e.message,e.error))
+  window.addEventListener('unhandledrejection',e=>showError(e.reason?.message??String(e.reason),e.reason))
+}
+</script>
+<script>
+//!GAME
+</script></body></html>
