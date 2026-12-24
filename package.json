@@ -1,0 +1,36 @@
+{
+  "name": "aegis",
+  "private": true,
+  "version": "0.36.0",
+  "type": "module",
+  "scripts": {
+    "setup": "npm ci --ignore-scripts --include=dev --no-audit --no-fund && npm run build && npm run check",
+    "create-game": "node scripts/kit.mjs create-game",
+    "install-skill": "node scripts/kit.mjs install-skill",
+    "test:kit": "node test/kit.mjs",
+    "build": "node scripts/build.mjs",
+    "build:test": "node scripts/build.mjs --test",
+    "test": "node scripts/test.mjs",
+    "test:browser": "node scripts/test.mjs --browser",
+    "start": "node server/index.mjs",
+    "check": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/oxanium": "^5.3.1",
+    "three": "0.186.1",
+    "ws": "8.18.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "^1.56.1"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "A browser flight sandbox with destructible city blocks, modular suits and an invasion campaign.",
+  "author": "Mnilax (https://x.com/mnilax)",
+  "homepage": "https://aegis.mnimiy.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mnilax/aegis.git"
+  }
+}
