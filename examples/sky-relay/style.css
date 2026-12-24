@@ -1,0 +1,106 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  color: #fff;
+  background: #102339;
+  font: 16px/1.35 system-ui, sans-serif;
+  --ice: #81fff0;
+  --edge: max(4vw, env(safe-area-inset-left));
+}
+canvas, body::before {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+body::before {
+  content: "";
+  background: linear-gradient(90deg, #04172be8, #071c3266 34%, transparent 58%),
+              linear-gradient(#0714278f, transparent 27%, transparent 72%, #071427c7);
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity .32s;
+}
+header, footer, main, #feedback, #route, #meters { position: fixed; z-index: 2 }
+header, #meters, #kicker, #feedback {
+  font-size: clamp(11px, 1vw, 15px);
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-weight: 750;
+  text-shadow: 0 1px 5px #051528a8;
+  pointer-events: none;
+}
+header {
+  top: max(4vh, env(safe-area-inset-top));
+  left: var(--edge);
+  right: var(--edge);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+svg { width: 2.7em; fill: var(--ice) }
+.status { margin-left: auto; font-variant-numeric: tabular-nums }
+.status b { color: var(--ice); font-size: 1.6em; letter-spacing: .03em }
+#route {
+  height: 3px;
+  left: var(--edge);
+  right: var(--edge);
+  top: calc(max(4vh, env(safe-area-inset-top)) + 42px);
+  background: #01182d40;
+  pointer-events: none;
+}
+#bar { height: 100%; background: var(--ice); transform-origin: left center; transform: scaleX(0) }
+main { left: 7%; top: 50%; transform: translateY(-45%); text-shadow: 0 2px 20px #021b2d66 }
+p { margin: 0 }
+#kicker { display: flex; align-items: center; gap: .75em; color: var(--ice) }
+#kicker::before { content: ""; height: 2px; width: 2em; background: currentColor }
+h1 {
+  margin: .22em 0;
+  font: 1000 min(10vw, 16vh)/.79 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -.075em;
+  transform: skewX(-11deg);
+}
+em { color: var(--ice); font-style: inherit }
+#mission { font-size: clamp(15px, 1.4vw, 22px); font-weight: 500 }
+button {
+  background: var(--ice);
+  color: #05253a;
+  border: 0;
+  border-radius: 4px;
+  margin-top: clamp(12px, 4vh, 36px);
+  padding: .8em 1.1em;
+  font: 800 16px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+button:hover { background: white }
+button:focus-visible { outline: 3px solid white; outline-offset: 4px }
+kbd { border: 1px solid #05253a55; border-radius: 3px; margin-left: 1em; padding: 3px 6px; font: 650 11px system-ui; text-transform: uppercase }
+i { font: bold 24px/1 system-ui; margin-left: 1em; vertical-align: -.06em }
+.controls { margin-top: 1em; color: #deedff; font-size: clamp(12px, 1vw, 15px) }
+.controls strong { display: none }
+footer { bottom: max(3vh, env(safe-area-inset-bottom)); right: var(--edge); font-size: 13px; text-shadow: 0 1px 5px #001627 }
+a { color: inherit; font-weight: 700; text-underline-offset: .2em }
+#meters { bottom: 3vh; left: var(--edge) }
+#feedback { top: 19%; width: 100%; text-align: center; font-size: 16px; color: var(--ice) }
+body[data-state="flying"] main, body:not([data-state="flying"]) :is(#meters, #route, #feedback),
+body[data-state="ready"] .status, body[data-state="loading"] :is(.status, .controls, #mission) { display: none }
+body[data-state="flying"]::before { background: linear-gradient(#04172bb8, transparent 20%, transparent 84%, #04172bb8) }
+@media (pointer: coarse) {
+  kbd, .controls span { display: none }
+  .controls strong { display: inline }
+}
+@media (max-aspect-ratio: 4/5) {
+  body::before { background: linear-gradient(#04172b99, transparent 28%, #04172be8 95%) }
+  main { top: auto; bottom: 10%; transform: none }
+  h1 { font-size: 13vw; margin: .3em 0 }
+  h1 br { display: none }
+}
+@media (max-height: 490px) {
+  main { top: 52%; transform: translateY(-45%) }
+  #kicker { display: none }
+  h1 { font-size: 12vh }
+  button { padding: .5em 1em }
+  .controls { margin-top: .5em }
+}

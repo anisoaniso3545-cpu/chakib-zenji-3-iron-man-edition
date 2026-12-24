@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sky Relay</title>
+  <link rel="icon" href="data:,">
+  <style>/*STYLE*/</style>
+</head>
+<body data-state="loading">
+  <canvas aria-label="Flight course at sunset"></canvas>
+  <header>
+    <svg viewBox="0 0 42 28" aria-hidden="true"><path d="M12 1h28L19 27H1L8 18h8l6-8H6z"/><path d="M3 13h12l-2 2H1z"/></svg>
+    <span>Sky Relay</span>
+    <div class="status">Gates &nbsp;<b id="score">0</b> / <span id="total"></span></div>
+  </header>
+  <div id="route"><div id="bar"></div></div>
+  <main>
+    <p id="kicker">Preparing suit</p>
+    <h1>Sky<br><em>Relay</em></h1>
+    <p id="mission">Fly through the glowing gates.</p>
+    <button id="launch" hidden><span>Launch</span> <kbd>Space</kbd><i>›</i></button>
+    <p class="controls"><span>WASD or arrows to steer &nbsp;·&nbsp; R to reset</span><strong>Drag to steer</strong></p>
+  </main>
+  <div id="feedback" aria-live="polite"></div>
+  <div id="meters"><b id="passed">0</b> passed</div>
+  <footer><a href="https://github.com/Mnilax/aegis" target="_blank" rel="noopener">AEGIS</a> by <a href="https://x.com/mnilax" target="_blank" rel="noopener">Mnilax</a></footer>
+  <script id="sky" type="text/plain">SKY_TEXTURE</script>
+  <script>//!GAME</script>
+</body>
+</html>
