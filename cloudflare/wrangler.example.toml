@@ -1,0 +1,11 @@
+name = "aegis-local"
+compatibility_date = "2026-04-01"
+main = "media.js"
+workers_dev = false
+preview_urls = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/aegis-ignition.mp4", "/aegis-ignition-av1.mp4"]
+not_found_handling = "none"

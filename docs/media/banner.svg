@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="288" viewBox="0 0 1280 288" role="img" aria-labelledby="name">
+  <title id="name">AEGIS — Flight, combat and destruction in the browser</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".24">
+      <stop stop-color="#081320"/><stop offset=".52" stop-color="#142941"/><stop offset=".83" stop-color="#314564"/><stop offset="1" stop-color="#131927"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#edac65" stop-opacity=".85"/><stop offset=".55" stop-color="#ef9355" stop-opacity=".28"/><stop offset="1" stop-color="#f28140" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" stroke="#a9d8fa" fill="none" opacity=".11"/></pattern>
+    <pattern id="glass" width="10" height="13" patternUnits="userSpaceOnUse"><path d="M2 1v7" stroke="#89c6e7" stroke-width="2" opacity=".25"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1280V288H0Z"/>
+  <ellipse cx="962" cy="214" rx="361" ry="259" fill="url(#halo)"/>
+  <path fill="url(#grid)" d="M0 0H1280V288H0Z"/>
+  <g fill="none" stroke="#caeaff" opacity=".4" transform="translate(960 139)">
+    <circle r="208" stroke-dasharray="2 12" stroke-width="5"/><circle r="192"/><circle r="157" stroke-dasharray="72 8 4 8"/><circle r="124" stroke-dasharray="2 5"/>
+    <path d="M-272 0H-119m238 0H273M0-144v36M0 108v48"/>
+  </g>
+  <g fill="#15243a" opacity=".64">
+    <path d="M600 288V205h20V288Z"/><path d="M629 288V216h26V288Z"/><path d="M658 288V227h32V288Z"/><path d="M687 288V238h38V288Z"/><path d="M716 288V249h21V288Z"/><path d="M745 288V152h27V288Z"/><path d="M774 288V163h33V288Z"/><path d="M803 288V174h39V288Z"/><path d="M832 288V185h22V288Z"/><path d="M861 288V196h28V288Z"/><path d="M890 288V207h34V288Z"/><path d="M919 288V218h40V288Z"/><path d="M948 288V229h23V288Z"/><path d="M977 288V240h29V288Z"/><path d="M1006 288V251h35V288Z"/><path d="M1035 288V154h18V288Z"/><path d="M1064 288V165h24V288Z"/><path d="M1093 288V176h30V288Z"/><path d="M1122 288V187h36V288Z"/><path d="M1151 288V198h19V288Z"/><path d="M1180 288V209h25V288Z"/><path d="M1209 288V220h31V288Z"/><path d="M1238 288V231h37V288Z"/><path d="M1267 288V242h20V288Z"/>
+  </g>
+  <path d="M624 288v-28h41v-21h52v-38h26v-31h20v31h16v26h43v23h42v-42h26v54h42v-16h67v-37h35v30h16v-67h43v51h23v-33h17V89h19V65h12V35h3v30h11v24h15v99h42v-49h40v-32h32v181Z" fill="#0b1626"/>
+  <path d="M1142 96h33v192h-33zM1054 179h28v109h-28zM731 211h37v77h-37zM1205 149h27v139h-27z" fill="url(#glass)"/>
+  <g transform="translate(960 139)" fill="#0c1a2a" stroke="#fdd48e" stroke-width="1.8">
+    <path d="M0-84 31-48 0-14-31-48ZM-92-60l38 8L0 10l54-62 38-8-16 32-16 3L0 49l-60-74-16-3Z"/>
+    <path fill="#fcb553" stroke="none" d="M0-71 19-48 0-27-19-48Z"/>
+    <path fill="#95e5f7" stroke="none" d="M-35-9 0 30 35-9 0 41Z"/>
+  </g>
+  <g font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3">
+    <text x="60" y="46" fill="#8feaff">MNILAX &#160; / &#160; FLIGHT SYSTEMS</text>
+    <text x="60" y="245" fill="#f9c265" letter-spacing="4">FLY &#160; / &#160; FIGHT &#160; / &#160; DESTROY</text>
+  </g>
+  <g transform="translate(46 70) scale(1.58)">
+  <defs>
+    <linearGradient id="titanium" x1="0" x2=".065" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".44" stop-color="#edf6ff"/><stop offset=".45" stop-color="#d5e4f0"/><stop offset="1" stop-color="#96b2ca"/></linearGradient>
+    <linearGradient id="amber" x1="0" x2=".07" y1="0" y2="1"><stop stop-color="#ffe29a"/><stop offset=".44" stop-color="#ffc559"/><stop offset=".45" stop-color="#ffb538"/><stop offset="1" stop-color="#f18622"/></linearGradient>
+  </defs>
+  <g transform="translate(12 2) skewX(-7)">
+    <path fill="url(#amber)" fill-rule="evenodd" d="M0 86 23 0H55L73 86H50L47 69H27L23 86ZM31 51H44L39 19Z"/>
+    <path fill="url(#titanium)" d="M79 0H135L131 18H101V33H129V51H101V68H133V86H79Z
+      M154 0H205L201 18H164V68H184V51H173V34H205V86H154L142 74V12Z
+      M214 0H236V86H214Z
+      M256 0H297L293 18H266V33H287L297 43V74L285 86H243L247 68H275V51H255L244 40V12Z"/>
+  </g>
+</g>
+  <path d="M0 285h530l-5 3H0Z" fill="#fdb553"/><path d="M535 285h745v3H531Z" fill="#6cdeff"/>
+</svg>
