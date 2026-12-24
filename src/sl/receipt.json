@@ -1,0 +1,42 @@
+{
+  "name": "SL UI Library",
+  "version": "1.3.1",
+  "source": "https://github.com/SLtowl/sl-ui-library",
+  "commit": "f6e89ed76a2642cd0cb14c914ea5b80cb49ea87c",
+  "license": "MIT",
+  "sources": [
+    {
+      "variant": "buttons-expand-toggle-v11",
+      "sha256": {
+        "index.html": "6894441a9697297fc72e6b5da5a77793046c812d7a310ab1329381a6b51032e8",
+        "buttons.css": "e5642979e19ccd1e0586bdb1afee94dac07af56f071c95ad2438b9d1b74a9ff2",
+        "buttons.js": "a96590a218946b6e4915cca9d75bd1b12f42f5a83a48dbadca175292b59a8c22"
+      }
+    },
+    {
+      "variant": "buttons-pin-toggle-v11",
+      "sha256": {
+        "index.html": "526c64b29b9fb797d5f95ec50e1e49de77ee6b34868909c5b3b1c919634d63fa",
+        "buttons.css": "3d2580492e98f1e809bfb3925a4882a5318ce6c227084b75e46467d5d423fc95",
+        "buttons.js": "f37a7dd0890e0714787137a7bfd46e1d94b9a4ff9c1789ff786f8e71df4026a6"
+      }
+    },
+    {
+      "variant": "buttons-view-switch-v11",
+      "sha256": {
+        "index.html": "644e825907b39d9f29f6ec06759c51c75f2aec938262e741a2057798684b82e3",
+        "buttons.css": "213b8209069ec9eee51c739984f2c5885fca3b4102444fd9ec3bf62570f8baa3",
+        "buttons.js": "717cfad38b747b8fdcb9d3d959ff706c300662a5843a27ea31ba04440d3bbbcb"
+      }
+    },
+    {
+      "variant": "glass-navigation-tabs",
+      "sha256": {
+        "index.html": "936d0ad46eb57d25dd38ade70f4b81ce5fa987a2baead9d9fc02a350a328315c",
+        "buttons.css": "fe411be51c8fd69aa699ce6f910e89b9b2cce12f41a93b1cc058fee36f14028f",
+        "buttons.js": "84ac8b7577e4f901697220b98f70a1d21331e305894b3d2558f526b34b675991"
+      }
+    }
+  ],
+  "adaptation": "Game markup in index.html. Shared surface and icon states in sl/controls.css, theme in cockpit.css. ES module controllers with game labels. Glass navigation uses selectGroup and the tabbar styles without the preview host."
+}

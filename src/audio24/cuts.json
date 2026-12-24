@@ -1,0 +1,740 @@
+{
+  "turbine": {
+    "source": "Jet Engine Start Cart.wav by C-V",
+    "url": "https://freesound.org/people/C-V/sounds/704945/",
+    "license": "CC0-1.0",
+    "sha256": "f8d7cb2fb0752ca3c371d60fbef12f9f3520263a5826b40c8573990cd8aae455",
+    "file": "air-src/704945.mp3",
+    "start": 43.32,
+    "end": 47.41,
+    "pitch": 0.84,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      68,
+      4700
+    ],
+    "overlapSec": 0.51,
+    "frames": 139490
+  },
+  "impeller": {
+    "source": "Jet Turbine Noise.flac by qubodup",
+    "url": "https://freesound.org/people/qubodup/sounds/205581/",
+    "license": "CC0-1.0",
+    "sha256": "2ec50b4f8a9a8935b4dde5d65f5f4c696743704c8de1da957664cfc0708a5f45",
+    "file": "air-src/205581.mp3",
+    "start": 57.03,
+    "end": 59.15,
+    "pitch": 0.61,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      380,
+      3870
+    ],
+    "overlapSec": 0.31,
+    "frames": 101294
+  },
+  "slip": {
+    "source": "Wind Tunnel by Electroviolence",
+    "url": "https://freesound.org/people/Electroviolence/sounds/234537/",
+    "license": "CC0-1.0",
+    "sha256": "bd0dc1fa38c31fb13e0595ea934b35c35ac747e4b02cd4dcf64ab69dbb8352ca",
+    "file": "air-src/234537.mp3",
+    "start": 10.03,
+    "end": 15.77,
+    "pitch": 1.08,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      70,
+      1810
+    ],
+    "overlapSec": 0.56,
+    "frames": 152154
+  },
+  "pressure": {
+    "source": "Flamethrower by SamsterBirdies",
+    "url": "https://freesound.org/people/SamsterBirdies/sounds/490166/",
+    "license": "CC0-1.0",
+    "sha256": "989b81015c7ab9759c106df548a0db18666b72bc12d37d90fabb0fb0a004959b",
+    "file": "hit-src/fs490166/490166_5487341-hq.mp3",
+    "start": 4.35,
+    "end": 7.88,
+    "pitch": 1,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      34,
+      105
+    ],
+    "overlapSec": 0.48,
+    "frames": 97600
+  },
+  "rumble": {
+    "source": "Air North 737 take-off by SoundsLikeYukon",
+    "url": "https://freesound.org/people/SoundsLikeYukon/sounds/820320/",
+    "license": "CC0-1.0",
+    "sha256": "6f1883b5eb0d068a1fb80fa9a3fa830f3a0f89431fa8ba704bd01a08707c227b",
+    "file": "air-src/820320.mp3",
+    "start": 68.12,
+    "end": 70.96,
+    "pitch": 0.6,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      68,
+      1470
+    ],
+    "overlapSec": 0.41,
+    "frames": 138346
+  },
+  "nozzle": {
+    "source": "Flame explosion.wav by Thobias_Groove",
+    "url": "https://freesound.org/people/Thobias_Groove/sounds/273718/",
+    "license": "CC0-1.0",
+    "sha256": "feea8057d76be328b494b0bf4f863e5d1c8088b1e8ea39d7526dcc40f12ff350",
+    "file": "hit-src/fs273718/273718_4652044-hq.mp3",
+    "start": 59.33,
+    "end": 61.51,
+    "pitch": 1.03,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      80,
+      3300
+    ],
+    "overlapSec": 0.26,
+    "frames": 59408
+  },
+  "rise": {
+    "source": "Jet Engine Start Cart.wav by C-V",
+    "url": "https://freesound.org/people/C-V/sounds/704945/",
+    "license": "CC0-1.0",
+    "sha256": "f8d7cb2fb0752ca3c371d60fbef12f9f3520263a5826b40c8573990cd8aae455",
+    "file": "air-src/704945.mp3",
+    "start": 8.52,
+    "end": 10.17,
+    "pitch": 1.37,
+    "glide": 2.2,
+    "reverse": false,
+    "bandHz": [
+      48,
+      5400
+    ],
+    "overlapSec": 0,
+    "frames": 29580
+  },
+  "vent": {
+    "source": "Jet Engine Start Cart.wav by C-V",
+    "url": "https://freesound.org/people/C-V/sounds/704945/",
+    "license": "CC0-1.0",
+    "sha256": "f8d7cb2fb0752ca3c371d60fbef12f9f3520263a5826b40c8573990cd8aae455",
+    "file": "air-src/704945.mp3",
+    "start": 102.91,
+    "end": 104.16,
+    "pitch": 1.7,
+    "glide": 1.26,
+    "reverse": false,
+    "bandHz": [
+      170,
+      5300
+    ],
+    "overlapSec": 0,
+    "frames": 27026
+  },
+  "pass": {
+    "source": "Jet.ogg by egomassive",
+    "url": "https://freesound.org/people/egomassive/sounds/536809/",
+    "license": "CC0-1.0",
+    "sha256": "e9502c2913848191a63e86d597c3959908eb56a544179b6ac30a1c2a31e6d735",
+    "file": "air-src/536809.mp3",
+    "start": 0.1,
+    "end": 1.57,
+    "pitch": 1.17,
+    "glide": 1.61,
+    "reverse": false,
+    "bandHz": [
+      130,
+      4180
+    ],
+    "overlapSec": 0,
+    "frames": 33842
+  },
+  "tear": {
+    "source": "Air North 737 take-off by SoundsLikeYukon",
+    "url": "https://freesound.org/people/SoundsLikeYukon/sounds/820320/",
+    "license": "CC0-1.0",
+    "sha256": "6f1883b5eb0d068a1fb80fa9a3fa830f3a0f89431fa8ba704bd01a08707c227b",
+    "file": "air-src/820320.mp3",
+    "start": 68.14,
+    "end": 70.52,
+    "pitch": 2.4,
+    "glide": 1.42,
+    "reverse": false,
+    "bandHz": [
+      64,
+      2700
+    ],
+    "overlapSec": 0,
+    "frames": 39874
+  },
+  "servo": {
+    "source": "ROBOTIC_Transformation_Insect_01_Servos_Clicks_Digital_stereo.wav by Mekaal",
+    "url": "https://opengameart.org/content/robotic-transformations",
+    "license": "CC0-1.0",
+    "sha256": "b10e696e2c01ef7c4b160577a5bd99c405e290c4410aaa574b2405dffd3faddf",
+    "file": "hit-src/robotic-transformations/ROBOTIC_Transformation_Insect_01_Servos_Clicks_Digital_stereo.wav",
+    "start": 0.019,
+    "end": 0.48,
+    "pitch": 0.87,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      440,
+      9900
+    ],
+    "overlapSec": 0,
+    "frames": 16956
+  },
+  "catch": {
+    "source": "clank1.wav by BMacZero",
+    "url": "https://opengameart.org/content/mechanical-sounds",
+    "license": "CC0-1.0",
+    "sha256": "899a46a8423fa0ca349b3c70a07a422d1eaa3a58695ce6facfbae074dd70226f",
+    "file": "hit-src/mechanical-sounds/clank1.wav",
+    "start": 0.036,
+    "end": 0.49,
+    "pitch": 1.05,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      122,
+      9780
+    ],
+    "overlapSec": 0,
+    "frames": 13836
+  },
+  "lock": {
+    "source": "mechanical2.wav by BMacZero",
+    "url": "https://opengameart.org/content/mechanical-sounds",
+    "license": "CC0-1.0",
+    "sha256": "27b4b6c3517c90d635295fca48fccd747950f869d680c871662f26038c3665ef",
+    "file": "hit-src/mechanical-sounds/mechanical2.wav",
+    "start": 0.036,
+    "end": 0.555,
+    "pitch": 1.09,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      175,
+      8700
+    ],
+    "overlapSec": 0,
+    "frames": 15236
+  },
+  "coil": {
+    "source": "Dynamite with sensor.wav by Listener",
+    "url": "https://opengameart.org/content/dynamite-sound-effect",
+    "license": "CC0-1.0",
+    "sha256": "ad55b10c962800ae54f888505fa097b842dd9fc6cf7eaadefe94782b413aa2ec",
+    "file": "hit-src/dynamite-sound-effect/Dynamite with sensor.wav",
+    "start": 0.737,
+    "end": 1.506,
+    "pitch": 1.16,
+    "glide": 1.85,
+    "reverse": false,
+    "bandHz": [
+      361,
+      11400
+    ],
+    "overlapSec": 0,
+    "frames": 16350
+  },
+  "spin": {
+    "source": "Power Charge by Sojan",
+    "url": "https://freesound.org/people/Sojan/sounds/407052/",
+    "license": "CC0-1.0",
+    "sha256": "e9a73baa7b068ce2ad5d8ceda632f2178ee88fb1abf52f0d3b5a531feddfeb5c",
+    "file": "sources/fs407052/407052_5477651-hq.mp3",
+    "start": 14.61,
+    "end": 18.3,
+    "pitch": 1.27,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      230,
+      6300
+    ],
+    "overlapSec": 0.54,
+    "frames": 75696
+  },
+  "charge": {
+    "source": "SciFi Gun - Mega Charge Cannon by dpren",
+    "url": "https://freesound.org/people/dpren/sounds/440147/",
+    "license": "CC0-1.0",
+    "sha256": "8d199d29acc9d3a7ec606563e079ad0b0f7c52de88b017b14040e5ad8fbd3ff3",
+    "file": "sources/fs440147/440147_3667999-hq.mp3",
+    "start": 3.83,
+    "end": 4.588,
+    "pitch": 1.28,
+    "glide": 1.94,
+    "reverse": false,
+    "bandHz": [
+      254,
+      9800
+    ],
+    "overlapSec": 0,
+    "frames": 15066
+  },
+  "arc": {
+    "source": "Sci-Fi Beam Device - Hollow Distorted by marlonnnnnn",
+    "url": "https://freesound.org/people/marlonnnnnn/sounds/831471/",
+    "license": "CC0-1.0",
+    "sha256": "c71c73577e71ff40473cbed1c5175b96d4bf9d946a86db8c2f12a9d3aaede925",
+    "file": "sources/fs831471/831471_195590-hq.mp3",
+    "start": 1.99,
+    "end": 5.25,
+    "pitch": 1.08,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      96,
+      6300
+    ],
+    "overlapSec": 0.47,
+    "frames": 81552
+  },
+  "fry": {
+    "source": "Energy Weapon Laser.wav by Romeo_Kaleikau",
+    "url": "https://freesound.org/people/Romeo_Kaleikau/sounds/588246/",
+    "license": "CC0-1.0",
+    "sha256": "b8412a93410de7f7334e0d92df2b435318bab9f6c315c8014546dba92376cc7f",
+    "file": "sources/fs588246/588246_10029869-hq.mp3",
+    "start": 3.103,
+    "end": 3.55,
+    "pitch": 0.91,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      350,
+      9300
+    ],
+    "overlapSec": 0.082,
+    "frames": 13094
+  },
+  "blast": {
+    "source": "Energy Weapon Laser.wav by Romeo_Kaleikau",
+    "url": "https://freesound.org/people/Romeo_Kaleikau/sounds/588246/",
+    "license": "CC0-1.0",
+    "sha256": "b8412a93410de7f7334e0d92df2b435318bab9f6c315c8014546dba92376cc7f",
+    "file": "sources/fs588246/588246_10029869-hq.mp3",
+    "start": 2.984,
+    "end": 3.91,
+    "pitch": 1.23,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      131,
+      9010
+    ],
+    "overlapSec": 0,
+    "frames": 24092
+  },
+  "coilOff": {
+    "source": "Energy Weapon Laser.wav by Romeo_Kaleikau",
+    "url": "https://freesound.org/people/Romeo_Kaleikau/sounds/588246/",
+    "license": "CC0-1.0",
+    "sha256": "b8412a93410de7f7334e0d92df2b435318bab9f6c315c8014546dba92376cc7f",
+    "file": "sources/fs588246/588246_10029869-hq.mp3",
+    "start": 3.54,
+    "end": 4.17,
+    "pitch": 0.97,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      172,
+      7830
+    ],
+    "overlapSec": 0,
+    "frames": 20784
+  },
+  "pulse": {
+    "source": "SciFi Gun - Mega Charge Cannon by dpren",
+    "url": "https://freesound.org/people/dpren/sounds/440147/",
+    "license": "CC0-1.0",
+    "sha256": "8d199d29acc9d3a7ec606563e079ad0b0f7c52de88b017b14040e5ad8fbd3ff3",
+    "file": "sources/fs440147/440147_3667999-hq.mp3",
+    "start": 4.88,
+    "end": 5.69,
+    "pitch": 1.38,
+    "glide": 1.91,
+    "reverse": false,
+    "bandHz": [
+      70,
+      7900
+    ],
+    "overlapSec": 0,
+    "frames": 15756
+  },
+  "spark": {
+    "source": "SciFi Gun - Mega Charge Cannon by dpren",
+    "url": "https://freesound.org/people/dpren/sounds/440147/",
+    "license": "CC0-1.0",
+    "sha256": "8d199d29acc9d3a7ec606563e079ad0b0f7c52de88b017b14040e5ad8fbd3ff3",
+    "file": "sources/fs440147/440147_3667999-hq.mp3",
+    "start": 4.602,
+    "end": 4.849,
+    "pitch": 1.12,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      421,
+      11100
+    ],
+    "overlapSec": 0,
+    "frames": 7058
+  },
+  "snap0": {
+    "source": "Laser Cannon 01.wav by klangfabrik",
+    "url": "https://freesound.org/people/klangfabrik/sounds/211947/",
+    "license": "CC0-1.0",
+    "sha256": "a901da5c67217c0c0e4c251421a5d769e7f8407a6bc67b8767722c30ef044872",
+    "file": "sources/fs211947/211947_181941-hq.mp3",
+    "start": 0.003,
+    "end": 0.337,
+    "pitch": 1.19,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      250,
+      10900
+    ],
+    "overlapSec": 0,
+    "frames": 8982
+  },
+  "snap1": {
+    "source": "Laser Cannon 01.wav by klangfabrik",
+    "url": "https://freesound.org/people/klangfabrik/sounds/211947/",
+    "license": "CC0-1.0",
+    "sha256": "a901da5c67217c0c0e4c251421a5d769e7f8407a6bc67b8767722c30ef044872",
+    "file": "sources/fs211947/211947_181941-hq.mp3",
+    "start": 0.958,
+    "end": 1.292,
+    "pitch": 1.19,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      250,
+      10900
+    ],
+    "overlapSec": 0,
+    "frames": 8982
+  },
+  "snap2": {
+    "source": "Laser Cannon 01.wav by klangfabrik",
+    "url": "https://freesound.org/people/klangfabrik/sounds/211947/",
+    "license": "CC0-1.0",
+    "sha256": "a901da5c67217c0c0e4c251421a5d769e7f8407a6bc67b8767722c30ef044872",
+    "file": "sources/fs211947/211947_181941-hq.mp3",
+    "start": 1.795,
+    "end": 2.129,
+    "pitch": 1.19,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      250,
+      10900
+    ],
+    "overlapSec": 0,
+    "frames": 8982
+  },
+  "jetPop": {
+    "source": "Flame explosion.wav by Thobias_Groove",
+    "url": "https://freesound.org/people/Thobias_Groove/sounds/273718/",
+    "license": "CC0-1.0",
+    "sha256": "feea8057d76be328b494b0bf4f863e5d1c8088b1e8ea39d7526dcc40f12ff350",
+    "file": "hit-src/fs273718/273718_4652044-hq.mp3",
+    "start": 3.75,
+    "end": 4.76,
+    "pitch": 1.45,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      47,
+      6700
+    ],
+    "overlapSec": 0,
+    "frames": 22290
+  },
+  "hiss": {
+    "source": "Blowtorch - Gas out by Sadiquecat",
+    "url": "https://freesound.org/people/Sadiquecat/sounds/707252/",
+    "license": "CC0-1.0",
+    "sha256": "343d9aae6b0933d91f247eb4b920e3f83245138d64ab81b601559880239c3426",
+    "file": "hit-src/fs707252/707252_5287430-hq.mp3",
+    "start": 3.91,
+    "end": 4.33,
+    "pitch": 1.24,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      900,
+      7400
+    ],
+    "overlapSec": 0,
+    "frames": 10838
+  },
+  "fire": {
+    "source": "Flamethrower by SamsterBirdies",
+    "url": "https://freesound.org/people/SamsterBirdies/sounds/490166/",
+    "license": "CC0-1.0",
+    "sha256": "989b81015c7ab9759c106df548a0db18666b72bc12d37d90fabb0fb0a004959b",
+    "file": "hit-src/fs490166/490166_5487341-hq.mp3",
+    "start": 2.31,
+    "end": 5.66,
+    "pitch": 1.09,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      73,
+      6500
+    ],
+    "overlapSec": 0.38,
+    "frames": 86188
+  },
+  "flare": {
+    "source": "ignition.flac by qubodup",
+    "url": "https://opengameart.org/content/flare-ignition",
+    "license": "CC0-1.0",
+    "sha256": "bd8281bcee65bc705755fd36bdf40d04fadddd474f52fd481233523e178b4ea1",
+    "file": "hit-src/flare-ignition/ignition.flac",
+    "start": 0.054,
+    "end": 1.14,
+    "pitch": 1.16,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      304,
+      9100
+    ],
+    "overlapSec": 0.18,
+    "frames": 24198
+  },
+  "burst": {
+    "source": "Flamethrower by SamsterBirdies",
+    "url": "https://freesound.org/people/SamsterBirdies/sounds/490166/",
+    "license": "CC0-1.0",
+    "sha256": "989b81015c7ab9759c106df548a0db18666b72bc12d37d90fabb0fb0a004959b",
+    "file": "hit-src/fs490166/490166_5487341-hq.mp3",
+    "start": 0.78,
+    "end": 1.66,
+    "pitch": 1.27,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      44,
+      7470
+    ],
+    "overlapSec": 0,
+    "frames": 22174
+  },
+  "whoosh": {
+    "source": "LEGIT_FIR_Fire_Staff 13-Audio.wav by LEGIT Audio",
+    "url": "https://opengameart.org/content/fire-staff-sound-effects",
+    "license": "CC0-1.0",
+    "sha256": "5b786d399d27d5388638a835de2351c72ce1340bfcc8ab00eb29e1476b1a5b73",
+    "file": "hit-src/fire-staff-sound-effects/LEGIT_FIR_Fire_Staff 13-Audio.wav",
+    "start": 0.017,
+    "end": 0.416,
+    "pitch": 1.16,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      64,
+      7200
+    ],
+    "overlapSec": 0,
+    "frames": 11006
+  },
+  "rush": {
+    "source": "LEGIT_FIR_Fire_Staff 1-Audio.wav by LEGIT Audio",
+    "url": "https://opengameart.org/content/fire-staff-sound-effects",
+    "license": "CC0-1.0",
+    "sha256": "bff2d501b06b6559df64a57228f39df3feabda41c32c9f9dda72600a3e3d0490",
+    "file": "hit-src/fire-staff-sound-effects/LEGIT_FIR_Fire_Staff 1-Audio.wav",
+    "start": 0.043,
+    "end": 0.832,
+    "pitch": 1.13,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      52,
+      6400
+    ],
+    "overlapSec": 0,
+    "frames": 22344
+  },
+  "puff": {
+    "source": "LEGIT_FIR_Fire_Staff 6-Audio.wav by LEGIT Audio",
+    "url": "https://opengameart.org/content/fire-staff-sound-effects",
+    "license": "CC0-1.0",
+    "sha256": "6c9e3eb3293a3ca6112047623eee5839378a96a95c1aed5119e49a59cce071ff",
+    "file": "hit-src/fire-staff-sound-effects/LEGIT_FIR_Fire_Staff 6-Audio.wav",
+    "start": 0.012,
+    "end": 0.507,
+    "pitch": 1,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      38,
+      8000
+    ],
+    "overlapSec": 0,
+    "frames": 15840
+  },
+  "body": {
+    "source": "sfx100v2_hit_01.ogg by rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-sfx-2",
+    "license": "CC0-1.0",
+    "sha256": "61b8b2a790e2c8dcf315886933aaefc89a8e4053d81c6869c264e40aa80f8233",
+    "file": "hit-src/100-cc0-sfx-2/sfx100v2_hit_01.ogg",
+    "start": 0.021,
+    "end": 0.39,
+    "pitch": 0.82,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      40,
+      7600
+    ],
+    "overlapSec": 0,
+    "frames": 14400
+  },
+  "plate": {
+    "source": "sfx100v2_metal_hit_01.ogg by rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-sfx-2",
+    "license": "CC0-1.0",
+    "sha256": "ad7167446b3d2fe0f5bb9009c4c4c6bca583107d4525549239782a22d84a5db0",
+    "file": "hit-src/100-cc0-sfx-2/sfx100v2_metal_hit_01.ogg",
+    "start": 0.009,
+    "end": 0.423,
+    "pitch": 0.96,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      84,
+      10800
+    ],
+    "overlapSec": 0,
+    "frames": 13800
+  },
+  "crush": {
+    "source": "metal_slam_01.ogg by rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "license": "CC0-1.0",
+    "sha256": "a335ccf202578bd740f930f0648a4dcbbbce3ebb2519335be023532578f56176",
+    "file": "hit-src/100-cc0-metal-and-wood-sfx/metal_slam_01.ogg",
+    "start": 0.034,
+    "end": 0.511,
+    "pitch": 0.81,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      68,
+      4900
+    ],
+    "overlapSec": 0,
+    "frames": 18844
+  },
+  "break": {
+    "source": "mechanical_explosion.wav by Spring Spring",
+    "url": "https://opengameart.org/content/mechanical-explosion",
+    "license": "CC0-1.0",
+    "sha256": "13e9f713bd0d5921b223b01d29d68bb7625a1a1fbf1894af35ebfd5ef72c8632",
+    "file": "hit-src/mechanical-explosion/mechanical_explosion.wav",
+    "start": 0,
+    "end": 1.22,
+    "pitch": 1,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      46,
+      6900
+    ],
+    "overlapSec": 0,
+    "frames": 39040
+  },
+  "impact": {
+    "source": "Dynamite with sensor.wav by Listener",
+    "url": "https://opengameart.org/content/dynamite-sound-effect",
+    "license": "CC0-1.0",
+    "sha256": "ad55b10c962800ae54f888505fa097b842dd9fc6cf7eaadefe94782b413aa2ec",
+    "file": "hit-src/dynamite-sound-effect/Dynamite with sensor.wav",
+    "start": 1.578,
+    "end": 2.73,
+    "pitch": 1.09,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      40,
+      7900
+    ],
+    "overlapSec": 0,
+    "frames": 33820
+  },
+  "shock": {
+    "source": "explosion3.ogg by EZduzziteh",
+    "url": "https://opengameart.org/content/explosions-4",
+    "license": "CC0-1.0",
+    "sha256": "ffacf6f1f6cc8deb364cec27b1b0abcb5191d8c6b4f5dfa5b58b27aef9f75b23",
+    "file": "hit-src/explosions-4/explosion3.ogg",
+    "start": 0.009,
+    "end": 1.28,
+    "pitch": 0.81,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      43,
+      6300
+    ],
+    "overlapSec": 0,
+    "frames": 50212
+  },
+  "sub": {
+    "source": "NenadSimic - Muffled Distant Explosion.wav by NenadSimic",
+    "url": "https://opengameart.org/content/muffled-distant-explosion",
+    "license": "CC0-1.0",
+    "sha256": "13a0bf75af94ec6d332bc71cba489b573466e05c4b17288158b3d683b41de39f",
+    "file": "hit-src/muffled-distant-explosion/NenadSimic - Muffled Distant Explosion.wav",
+    "start": 0.009,
+    "end": 1.62,
+    "pitch": 1.11,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      32,
+      93
+    ],
+    "overlapSec": 0,
+    "frames": 46444
+  },
+  "kick": {
+    "source": "cannon_02.ogg by rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+    "license": "CC0-1.0",
+    "sha256": "716392af61b29dabe637c2616091207f390d25357aae3d4c625df5dfea7e961d",
+    "file": "hit-src/25-cc0-bang-firework-sfx/cannon_02.ogg",
+    "start": 0.014,
+    "end": 0.901,
+    "pitch": 1.27,
+    "glide": null,
+    "reverse": false,
+    "bandHz": [
+      90,
+      7900
+    ],
+    "overlapSec": 0,
+    "frames": 22350
+  }
+}
